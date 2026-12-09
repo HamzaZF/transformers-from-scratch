@@ -1,6 +1,8 @@
 # Transformers from Scratch
 
-A locally runnable course website and its companion PyTorch project. The goal: understand the
+**Read the course online: https://hamzazf.github.io/transformers-from-scratch/** (nothing to install)
+
+A course website and its companion PyTorch project. The goal: understand the
 original Transformer well enough to derive its main equations, implement its components,
 debug training, and pretrain a small GPT-style language model from random initialisation.
 
@@ -14,9 +16,13 @@ files), and an exercise with a revealable solution.
 
 ## Quick start
 
-On Windows, the shortest way to open the course: double-click **`open-course-site.bat`** in
-this folder. It starts the site and opens it in your browser; keep its window open while you
-study. The site only answers while that window (or `npm run dev`) is running.
+To read the course, use the link above. It is published with GitHub Pages: every push to
+`main` rebuilds and redeploys it automatically (`.github/workflows/pages.yml`, about one minute).
+
+To run it on your own machine instead (needed only if you want to change lessons or see your
+own training runs in the labs): on Windows, double-click **`open-course-site.bat`** in this
+folder. It starts the site and opens it in your browser; keep its window open while you study.
+The local site only answers while that window (or `npm run dev`) is running.
 
 ```bash
 # 1. the website (Node 18+)

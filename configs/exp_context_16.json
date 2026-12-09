@@ -1,0 +1,10 @@
+{
+  "name": "exp_context_16",
+  "data": { "source": "data/tiny_fables.txt", "tokenizer": "char", "dir": "data/char_smoke" },
+  "model": { "block_size": 16, "n_layer": 2, "n_head": 4, "d_model": 64, "dropout": 0.1 },
+  "train": {
+    "batch_size": 128, "token_budget": 2048000, "lr": 0.002, "min_lr": 0.0002, "warmup_steps": 100,
+    "weight_decay": 0.1, "eval_every": 100, "eval_iters": 20, "seed": 0, "threads": 4
+  },
+  "sample": { "prompt": "A clever fox", "max_new_tokens": 220, "temperature": 0.8, "top_k": 40 }
+}

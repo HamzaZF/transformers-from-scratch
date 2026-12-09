@@ -1,0 +1,10 @@
+{
+  "name": "char_overfit",
+  "data": { "source": "data/tiny_fables.txt", "tokenizer": "char", "dir": "data/char_smoke" },
+  "model": { "block_size": 64, "n_layer": 2, "n_head": 4, "d_model": 64, "dropout": 0.0 },
+  "train": {
+    "batch_size": 32, "max_steps": 1500, "lr": 0.002, "min_lr": 0.0002, "warmup_steps": 100,
+    "weight_decay": 0.0, "eval_every": 50, "eval_iters": 20, "train_fraction": 0.01, "seed": 0, "threads": 4
+  },
+  "sample": { "prompt": "A clever fox", "max_new_tokens": 220, "temperature": 0.8, "top_k": 40 }
+}

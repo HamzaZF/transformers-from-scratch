@@ -1,0 +1,19 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+
+# generated data and training outputs at the repository root
+# (recreate with scripts/reproduce.py; the site's own copies live in web/public/)
+/data/
+/runs/
+
+# web
+web/node_modules/
+web/dist/
+
+# local tooling and unrelated projects that happen to live in this folder
+/.claude/
+/secprep/
+/reports/
+/research_notes/

@@ -1,0 +1,18 @@
+[project]
+name = "transformers-from-scratch"
+version = "1.0.0"
+description = "Companion PyTorch project for the Transformers from Scratch course"
+requires-python = ">=3.10"
+dependencies = ["torch>=2.2", "numpy>=1.26"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[tool.setuptools.packages.find]
+include = ["tfs*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+markers = ["slow: tests that train for more than a few seconds"]
+filterwarnings = ["ignore::pytest.PytestRemovedIn10Warning"]

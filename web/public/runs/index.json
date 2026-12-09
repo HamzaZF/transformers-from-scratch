@@ -1,0 +1,92 @@
+[
+ {
+  "name": "char_smoke",
+  "title": "Character model, tiny fables (CPU smoke test)",
+  "description": "2 layers, d_model 64, 107K parameters, character tokenizer, context 64.",
+  "file": "char_smoke.json",
+  "tokenizer": "char",
+  "parameters": 107328,
+  "tokens_processed": 4096000,
+  "final_val_loss": 0.284525965154171
+ },
+ {
+  "name": "char_overfit",
+  "title": "Overfitting demo: 1% of the training data",
+  "description": "Same model as the smoke test, trained on only the first 1% of the training tokens, no dropout, no weight decay.",
+  "file": "char_overfit.json",
+  "tokenizer": "char",
+  "parameters": 107328,
+  "tokens_processed": 3072000,
+  "final_val_loss": 1.1486602813005446
+ },
+ {
+  "name": "bpe_fables",
+  "title": "Subword (BPE-512) model, tiny fables",
+  "description": "Same architecture as the smoke test, but tokens are byte-pair-encoded subwords learned from the training split.",
+  "file": "bpe_fables.json",
+  "tokenizer": "bpe",
+  "parameters": 136960,
+  "tokens_processed": 2457600,
+  "final_val_loss": 0.3208710625767708
+ },
+ {
+  "name": "exp_context_16",
+  "title": "Experiment: context length 16",
+  "description": "Controlled experiment. Context 16, batch 128: 2,048 tokens per step and 2,048,000 training tokens, as in the other two runs.",
+  "file": "exp_context_16.json",
+  "tokenizer": "char",
+  "parameters": 104256,
+  "tokens_processed": 2048000,
+  "final_val_loss": 0.6281163036823273
+ },
+ {
+  "name": "exp_context_64",
+  "title": "Experiment: context length 64",
+  "description": "Controlled experiment. Context 64, batch 32: 2,048 tokens per step and 2,048,000 training tokens, as in the other two runs.",
+  "file": "exp_context_64.json",
+  "tokenizer": "char",
+  "parameters": 107328,
+  "tokens_processed": 2048000,
+  "final_val_loss": 0.5359327003359795
+ },
+ {
+  "name": "exp_context_256",
+  "title": "Experiment: context length 256",
+  "description": "Controlled experiment. Context 256, batch 8: 2,048 tokens per step and 2,048,000 training tokens, as in the other two runs.",
+  "file": "exp_context_256.json",
+  "tokenizer": "char",
+  "parameters": 119616,
+  "tokens_processed": 2048000,
+  "final_val_loss": 1.1110254585742951
+ },
+ {
+  "name": "exp_context_64_long",
+  "title": "Experiment: context length 64, 4x budget",
+  "description": "Follow-up to the controlled experiment: context 64, batch 32, 8,192,000 training tokens.",
+  "file": "exp_context_64_long.json",
+  "tokenizer": "char",
+  "parameters": 107328,
+  "tokens_processed": 8192000,
+  "final_val_loss": 0.21595797389745713
+ },
+ {
+  "name": "exp_context_256_long",
+  "title": "Experiment: context length 256, 4x budget",
+  "description": "Follow-up to the controlled experiment: context 256, batch 8, 8,192,000 training tokens.",
+  "file": "exp_context_256_long.json",
+  "tokenizer": "char",
+  "parameters": 119616,
+  "tokens_processed": 8192000,
+  "final_val_loss": 0.21620508804917335
+ },
+ {
+  "name": "tinystories_small",
+  "title": "TinyStories, BPE-2048, 4 layers",
+  "description": "4 layers, d_model 128, context 128, byte-pair tokenizer with 2,048 tokens trained on the training slice only.",
+  "file": "tinystories_small.json",
+  "tokenizer": "bpe",
+  "parameters": 1071872,
+  "tokens_processed": 12001280,
+  "final_val_loss": 2.5063416838645933
+ }
+]
